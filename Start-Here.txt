@@ -1,0 +1,29 @@
+﻿WILLOW   /   2027 ULTIMATE LIFE PLANNER
+
+1. Extract the ZIP. Open index.html in a browser that runs local HTML and allows local storage. Keep the file in the same place. Some mobile file preview apps cannot run scripts. Use a desktop browser if your device only shows a preview.
+
+2. Explore the examples. In Settings choose Remove sample data, then set your first name, currency, appearance and first weekday. Currency changes labels only.
+
+3. Start with one task in Quick add. Tap its title to edit. Check off habits in the seven days ending on the selected date. Use Wellness for water, sleep and mood. Calendar includes tasks, events and bill dates.
+
+4. Open Budget and edit your monthly targets. Enter income received, then expenses. Record unpaid bills under Bills. Check each once paid to include it as spending on the due date. Add each occurrence separately. Reminders appear inside the planner. See Help & guide for calculation details.
+
+5. Reopen the same file in the same browser to check saving before entering important data. Entries are stored in browser storage, separate from the HTML file. Use one tab at a time. Avoid private mode and back up regularly from Settings. Download backup creates a JSON file you can restore on another device. CSV is for spreadsheets only. Protect your backups as they contain unencrypted personal information.
+
+PERSONALIZE YOUR PLANNER
+
+In Settings, select any of 15 palettes, choose Light or Dark and pick a background. These choices save immediately. Upload a square PNG, JPG or WebP logo under 10 MB. Restore Willow logo returns to the leaf. Your logo and colors are stored locally and included in JSON backups. Other copies of the HTML file do not automatically inherit your customizations.
+
+SCREEN LOCK
+
+Download a backup before enabling a lock. Choose a PIN of 4 to 8 digits or select at least four different pattern dots in order. Repeat to confirm. Use the padlock in the header to lock now. Reopening the planner also locks it. Use the current PIN or pattern to change or remove the lock in Settings.
+
+This is a screen privacy feature only. Stored data and backups are unencrypted. There is no account recovery. If you forget the code, open the planner in another browser and restore your most recent JSON backup. The lock stays in the original browser.
+
+BACKUP, RESTORE AND DELETE
+
+Use Settings > Download full backup to save a private JSON file. Restore all data lets you select that file and review the entry count. Choose Replace and restore to replace the whole planner, including your logo and settings. Your current screen lock stays unchanged.
+
+Delete all data clears this browser's planner and screen lock. Download a backup first, then choose Delete permanently in the confirmation window. You will have an empty planner. Previously downloaded files are unaffected. To clear just the examples, use Remove sample data only.
+
+Dashboard banner — Click Change image (camera icon on mobile) or Settings > Change dashboard banner. Choose a wide JPG, PNG or WebP up to 10 MB, adjust its vertical position and select Save image. Restore mountains returns to the original illustration. The picture is included in your JSON backup.

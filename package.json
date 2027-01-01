@@ -1,0 +1,22 @@
+{
+  "name": "willow-planner",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build:demo": "node scripts/build.mjs demo",
+    "build:buyer": "node scripts/build.mjs buyer",
+    "build:online": "node scripts/build.mjs online",
+    "build": "npm run build:demo && npm run build:buyer && npm run build:online",
+    "test": "npm run build && node scripts/test.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "@supabase/supabase-js": "2.121.0",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "pngjs": "7.0.0"
+  }
+}

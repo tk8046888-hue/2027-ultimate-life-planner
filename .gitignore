@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.vercel/
+*.log
+.test-*/
+/*.zip
+/Willow-Listing*/
+/Listing-Preview.jpg
+/*preview.png
+/sections.png
+/settings.png
+/Willow-*.json
+/Willow-*.csv
